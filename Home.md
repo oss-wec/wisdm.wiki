@@ -4,7 +4,7 @@ Welcome to the wisdm help docs!
 
 I've sent all of you an email with the url for the website. Please use that to visit the website.
 
-* [Animal Log](#)
+* [Animal Log](https://github.com/oss-wec/wisdm/wiki/Animal-Log)
 * [Projects](#)
 * [New Encounter](#)
 * [Species Groups](#)
